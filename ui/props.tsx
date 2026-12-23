@@ -33,7 +33,6 @@ export default function PropsExtension({ portfolio, org, tool, section, tree, qu
     query?: Record<string, string>;
 }) {
 
-    console.log('PROPS >> Portfolio/Org/Tool/Section', portfolio, org, tool, section);
 
     const currentSection = (!section || EMPTY_SECTIONS.includes(section)) ? 'dashboard' : section;
     const isMarketplace = MARKETPLACE_SECTIONS.includes(currentSection);
